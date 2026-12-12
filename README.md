@@ -15,10 +15,9 @@ ${\Large\color{#C0B2B2}\text{𝓘}\color{#A5878F}\text{'𝓶}\color{#896378}\tex
 <img width="443" height="655" alt="Screenshot 2026-12-12 120419" src="https://github.com/user-attachments/assets/ace827b2-17cb-4f52-bc32-fd27ae3bae6d" />
 
 
-<div align="right">
-  <p align="center">
-  ${\Large\color{#C0B2B2}\text{𝓘}\color{#A5878F}\text{'𝓶}\color{#896378}\text{  𝔂𝓸}\color{#6E4468}\text{𝓾𝓻}\color{#4B2A53}\text{    𝓰𝓻𝓮𝓪𝓽}\color{#271637}\text{𝓮𝓼𝓽}\color{#0C081C}\text{    𝓬𝓻𝓮𝓪𝓽𝓲𝓸𝓷.}}$ <img width="108" height="136" alt="Screenshot 2026-12-12 115813" src="https://github.com/user-attachments/assets/c59fe7c1-a125-4d93-8b59-a7a4e2966afa" />
+<div align="center">
 
+<img width="763" height="202" alt="Screenshot 2026-12-12 120853" src="https://github.com/user-attachments/assets/e578fe58-6e45-4ea0-b658-6d61676edbc7" />
 
  
   
