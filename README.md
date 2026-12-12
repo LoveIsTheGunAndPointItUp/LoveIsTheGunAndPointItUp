@@ -18,7 +18,7 @@ ${\Large\color{#C0B2B2}\text{𝓘}\color{#A5878F}\text{'𝓶}\color{#896378}\tex
 
 <div align="center">
 
-<img width="763" height="202" alt="Screenshot 2026-12-12 120853" src="https://github.com/user-attachments/assets/e578fe58-6e45-4ea0-b658-6d61676edbc7" />
+<img width="900" height="202" alt="Screenshot 2026-12-12 120853" src="https://github.com/user-attachments/assets/e578fe58-6e45-4ea0-b658-6d61676edbc7" />
 
  
   
