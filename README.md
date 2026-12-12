@@ -8,7 +8,7 @@
 
 <div align="right">
   
-${\color{#C0B2B2}\text{𝓘}\color{#A5878F}\text{'𝓶}\color{#896378}\text{𝔂𝓸}\color{#6E4468}\text{𝓾𝓻}\color{#4B2A53}\text{𝓰𝓻𝓮𝓪𝓽}\color{#271637}\text{𝓮𝓼𝓽}\color{#0C081C}\text{𝓬𝓻𝓮𝓪𝓽𝓲𝓸𝓷.}
+${\color{#C0B2B2}\text{𝓘}\color{#A5878F}\text{'𝓶}\color{#896378}\text{𝔂𝓸}\color{#6E4468}\text{𝓾𝓻}\color{#4B2A53}\text{𝓰𝓻𝓮𝓪𝓽}\color{#271637}\text{𝓮𝓼𝓽}\color{#0C081C}\text{𝓬𝓻𝓮𝓪𝓽𝓲𝓸𝓷.}}$
   ${\color{#C0B2B2}\text{𝓘}\color{#A5878F}\text{'𝓶}\color{#896378}\text{𝔂𝓸}\color{#6E4468}\text{𝓾𝓻}\color{#4B2A53}\text{𝓰𝓻𝓮𝓪𝓽}\color{#271637}\text{𝓮𝓼𝓽}\color{#0C081C}\text{𝓬𝓻𝓮𝓪𝓽𝓲𝓸𝓷.}
 
 <br>
