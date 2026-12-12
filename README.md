@@ -2,10 +2,9 @@
 
   <div align="left"> 
     
-<img width="1534" height="863" alt="image" src="https://github.com/user-attachments/assets/8484c93c-f53b-48bf-82f5-e6647735dc9b" />
+<img width="977" height="236" alt="Screenshot 2026-12-12 113334" src="https://github.com/user-attachments/assets/fb41d74e-0a32-4418-a22d-ece4cd81bb45" />
   
-
-<img width="736" height="736" alt="1fb67aa42554418ec758d7fcbbd8573a" src="https://github.com/user-attachments/assets/31b1debc-454f-4a9b-bab1-5864c560ac4a" />
+<img width="457" height="641" alt="Screenshot 2026-12-12 113728" src="https://github.com/user-attachments/assets/a6ee7a03-733e-4ce6-bc03-2b6ee0bcae4e" />
 
 
 
