@@ -1,5 +1,5 @@
 <div align="center">
-<p align="middle"><img src="https://komarev.com/ghpvc/?username=LoveIsTheGunAndPointItUp&label=🌈　&color6E4468**" alt="visitor counter">
+<p align="middle"><img src="https://komarev.com/ghpvc/?username=LoveIsTheGunAndPointItUp&label=Welcomee!&color6E4468**" alt="visitor counter">
   
   <div align="left"> 
     
